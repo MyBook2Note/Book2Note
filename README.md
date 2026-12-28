@@ -1,5 +1,10 @@
-To create structure like:
+# AI Engineering Notes 📚
 
+A complete knowledge repository covering Python, Machine Learning, Deep Learning, Generative AI, LLMs, RAG, AI Agents, MLOps, and AI Engineering.
+
+## 📂 Repository Structure
+
+```text
 AI-ENGINEERING-NOTES/
 │
 ├── README.md
@@ -407,3 +412,27 @@ AI-ENGINEERING-NOTES/
     ├── rag-debugging.md
     ├── deployment-errors.md
     └── lessons-learned.md
+```
+
+## 📌 Quick Navigation
+
+- [Python Programming](01-PYTHON-PROGRAMMING/README.md)
+- [Mathematics for AI](02-MATHEMATICS-FOR-AI/README.md)
+- [SQL and Databases](03-SQL-AND-DATABASES/README.md)
+- [Data Engineering](04-DATA-ENGINEERING/README.md)
+- [Machine Learning](05-MACHINE-LEARNING/README.md)
+- [Deep Learning](06-DEEP-LEARNING/README.md)
+- [NLP](07-NLP/README.md)
+- [Generative AI and LLM](08-GENERATIVE-AI-AND-LLM/README.md)
+- [RAG](09-RAG-RETRIEVAL-AUGMENTED-GENERATION/README.md)
+- [AI Agents](10-AI-AGENTS-AND-AGENTIC-AI/README.md)
+- [AI Frameworks](11-AI-FRAMEWORKS/README.md)
+- [API and Backend Development](12-API-AND-BACKEND-DEVELOPMENT/README.md)
+- [Deployment and Cloud](13-DEPLOYMENT-AND-CLOUD/README.md)
+- [MLOps and Monitoring](14-MLOPS-AND-MONITORING/README.md)
+- [AI System Design](15-AI-SYSTEM-DESIGN/README.md)
+- [AI Projects](16-AI-PROJECTS/README.md)
+- [Interview Preparation](17-INTERVIEW-PREPARATION/README.md)
+- [Cheatsheets](18-CHEATSHEETS-AND-QUICK-REFERENCES/)
+- [Research and Resources](19-RESEARCH-PAPERS-AND-RESOURCES/README.md)
+- [Troubleshooting](20-TROUBLESHOOTING-AND-LEARNINGS/README.md)
