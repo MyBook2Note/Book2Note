@@ -1,8 +1,5 @@
-# AI Engineering Notes 📚
 
-A complete knowledge repository covering Python, Machine Learning, Deep Learning, Generative AI, LLMs, RAG, AI Agents, MLOps, and AI Engineering.
-
-## 📂 Repository Structure
+**Repository Structure**
 
 ```text
 AI-ENGINEERING-NOTES/
