@@ -1,0 +1,170 @@
+Q1. Find the second-largest number in a list without sorting.
+Input:
+nums = [10, 20, 4, 45, 99, 99, 67]
+
+Expected solution:
+def second_largest(nums):
+    first = second = float('-inf')
+
+    for num in nums:
+        if num > first:
+            second = first
+            first = num
+        elif first > num > second:
+            second = num
+
+    return second if second != float('-inf') else None
+
+
+nums = [10, 20, 4, 45, 99, 99, 67]
+print(second_largest(nums))
+
+Output:
+67
+
+Q2. Find duplicate elements in a list.
+Input:
+nums = [1, 2, 3, 2, 4, 5, 1, 6]
+
+Expected solution:
+def find_duplicates(nums):
+  seen = set()
+  duplicates = set()
+
+  for num in nums:
+    if num in seen:
+      duplicates.add(num)
+    else:
+      nums.add(num)
+  return list(dulicates)
+  
+find_duplicates(nums)
+    
+Output:
+[1, 2]
+
+
+Q3. Reverse a string without using slicing.
+Expected solution:
+def reverse_string(str):
+  result = ""
+  for char in str:
+    result = char + result
+
+return result
+reverse_string("python")
+
+Output: nohtyp
+
+Q4. Count the frequency of each word in a sentence.
+from collections inport counter
+text = "AI is powerful and AI is growing"
+words = text.lower().split()
+frequency = counter(words)
+
+print(frequency)
+
+Interview follow-up: How would you remove stopwords before calculating word frequency?
+stopwords = {"is", "and", "the"}
+
+filtered_words = [
+    word for word in words
+    if word not in stopwords
+]
+print(Counter(filtered_words))
+
+Q5. Find the missing number from 1 to N.
+def missing_number(nums, n):
+    expected = n * (n + 1) // 2
+    actual = sum(nums)
+
+    return expected - actual
+
+
+nums = [1, 2, 3, 5, 6]
+print(missing_number(nums, 6))
+
+2. Python advanced coding questions
+Q6. What is the difference between list and generator? Write a generator function.
+Solution:
+
+
+python
+def generate_numbers(n):
+    for i in range(n):
+        yield i
+
+
+for num in generate_numbers(5):
+    print(num)
+Output:
+0
+1
+2
+3
+4
+
+Explanation:
+Lists store all elements in memory.
+Generators produce values one at a time.
+yield pauses function execution and resumes when the next value is requested.
+
+AI Engineer relevance:
+Generators are useful when processing:
+Large datasets.
+Large text files.
+Streaming LLM responses.
+Batch inference pipelines.
+
+Q7. Implement a decorator to calculate execution time.
+import time
+def calculate_time(func):
+
+    def wrapper(*args, **kwargs):
+        start = time.time()
+        result = func(*args, **kwargs)
+        end = time.time()
+        print("Execution time:", end - start)
+        return result
+    return wrapper
+
+@calculate_time
+def process_data():
+    time.sleep(2)
+    return "Completed"
+
+print(process_data())
+
+Q8. Implement a function to split data into batches.
+def batch_data(data, batch_size):
+    for i in range(0, len(data), batch_size):
+        yield data[i:i + batch_size]
+
+data = [1, 2, 3, 4, 5, 6, 7, 8]
+
+for batch in batch_data(data, 3):
+    print(batch)
+    
+[1, 2, 3]
+[4, 5, 6]
+[7, 8]
+
+AI Engineer relevance: Batch processing is commonly used during embedding generation and model inference.
+_____________________________________________________________________________________
+ NumPy and Pandas coding questions
+
+ These are frequently asked in ML and AI interviews.
+
+Q9. Normalize a NumPy array using Min-Max normalization.
+
+import numpy as np
+
+data = np.array([10, 20, 30, 40, 50])
+
+#Formula
+normalized = (
+    (data - data.min()) /
+    (data.max() - data.min())
+)
+
+print(normalized)
