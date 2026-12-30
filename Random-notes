@@ -1,9 +1,19 @@
 If you are planning to develop production-grade Generative AI applications, I would recommend learning both, but in this order:
-
 LangChain: Understand LLMs, prompts, embeddings, RAG, retrievers, and tools.
-
 LangGraph: Learn agent workflows, state management, multi-agent systems, and human-in-the-loop.
-
 Azure AI Foundry: Learn model deployment, enterprise security, evaluation, monitoring, and hosting.
-
 Integration: Build a LangGraph application using Azure OpenAI and deploy it through Foundry.
+
+Level 3: Questions related to real development experience
+Because you already have software development experience, interviewers may also ask:
+How did you design your REST APIs?
+How did you handle exceptions?
+How did you validate uploaded PDF files?
+How did you handle large documents?
+How did you manage API keys?
+How did you handle multiple concurrent users?
+How would you deploy this application?
+How would you optimize response time?
+How would you reduce LLM API costs?
+How would you prevent prompt injection?
+
